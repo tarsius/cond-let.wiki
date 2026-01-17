@@ -1,1 +1,2 @@
+- [[https://github.com/tarsius/cond-let/wiki/Status][Status of this implementation]]
 - [[https://github.com/tarsius/cond-let/wiki/Differences][Differences between built-in and Cond-Let's implementations]]
