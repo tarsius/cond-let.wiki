@@ -34,7 +34,7 @@ the optimal behavior is, cannot possibly evolve over time.
 
 I have now used this successfully for several months in many of my
 packages, including Magit, Transient and Forge.  There were no bugs or
-breaking changes.  (Okay okay, there was one typo in a the debug
+breaking changes.  (Okay okay, there was one typo in a debug
 declaration.) I am still happy with what I have come up with.  I've
 added one additional form, ~when$~, which was missing from the initial
 alpha release.
