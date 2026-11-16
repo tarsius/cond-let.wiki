@@ -1,5 +1,9 @@
-*TL;DR* The current release of this library is a beta release.
-Breaking changes are unlikely, but I cannot rule them out completely.
+- 2026-05-01: v1.0 is out.
+
+- 2026-01-17: The current release of this library is a beta release.
+  Breaking changes are unlikely, but I cannot rule them out completely.
+
+----
 
 IMO the biggest issue with the built-in implementations of the forms
 also provided by this library, is not so much that mistakes were made,
